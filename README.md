@@ -1,6 +1,6 @@
 # Paulo Alves
 
-### Computer engineer building backend systems, data platforms and applied ML
+### Computer engineer building backend systems, data platforms and ML pipelines
 
 I’m completing an MSc in Computer Science and Engineering at Universidade do Minho, after a BSc at Universidade da Madeira. I enjoy working across the full path from trustworthy data to usable software: APIs, pipelines, model evaluation and deployment.
 
@@ -19,8 +19,8 @@ I’m open to full-time software engineering, backend, data engineering, machine
 ## Technical focus
 
 - **Backend and systems:** Java, Spring Boot, REST APIs, event-driven services, microservices and distributed workflows.
-- **Data and ML:** Python, SQL, ETL/ELT, dimensional modelling, data quality, LightGBM, TensorFlow and experiment evaluation.
-- **Delivery and operations:** PostgreSQL, Docker, Kubernetes, GCP, Ansible, Prometheus, Grafana and k6.
+- **Data and ML:** Python, SQL, ETL/ELT, dimensional modelling, data quality.
+- **DB, tools and others:** PostgreSQL, Docker, Kubernetes, GCP, Ansible, Prometheus, Grafana and k6.
 
 ## Education
 
@@ -32,4 +32,4 @@ Some case-study repositories remain private. The portfolio links explain the arc
 
 ## Connect
 
-[Portfolio](https://pauloalvesprojects.serveblog.net/) · [GitHub](https://github.com/PaulAlv99) · [LinkedIn](https://www.linkedin.com/in/paulo-alves-a30993151/)
+[Portfolio](https://paulo-alves.tech/) · [GitHub](https://github.com/PaulAlv99) · [LinkedIn](https://www.linkedin.com/in/paulo-alves-a30993151/)
